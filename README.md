@@ -1,0 +1,2 @@
+# logica
+Nums en JS 
